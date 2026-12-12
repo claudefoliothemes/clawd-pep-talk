@@ -1,0 +1,17 @@
+{
+  "name": "clawd-pep-talk",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial Clawd sticker-sheet fan theme for the Claude Code desktop app, with an encouraging line that changes through the day."
+  },
+  "plugins": [
+    {
+      "name": "clawd-pep-talk",
+      "source": "./",
+      "description": "An unofficial fan theme: pixel Clawd stickers on a dark desk mat, and a speech bubble with a new encouraging line every twenty minutes, matched to the time of day."
+    }
+  ]
+}

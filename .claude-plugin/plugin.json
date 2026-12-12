@@ -1,0 +1,21 @@
+{
+  "name": "clawd-pep-talk",
+  "version": "0.1.0",
+  "description": "A sheet of stickers on a dark desk mat: pixel Clawds cut out with a white border, bobbing gently, with stars and hearts around them, and a speech bubble where the one on the right says something encouraging. What it says changes every twenty minutes, all day, seventy-two lines in all, matched to the hour on your own clock, and the Clawd that says it changes with the time of day: a nightcap late, a mug of coffee early, a headband for the morning push, sunglasses at midday, stars in its eyes in the afternoon, and a party hat in the evening. An unofficial fan theme, not made by or affiliated with Anthropic.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/clawd-pep-talk",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "clawd",
+    "fan-theme",
+    "stickers",
+    "motivation",
+    "quotes"
+  ],
+  "repository": "https://github.com/claudefoliothemes/clawd-pep-talk"
+}
